@@ -12,7 +12,7 @@ jobs:
       - name: Preparar www/index.html
         run: |
           mkdir -p www
-          cp "cabcito(Copy).html" www/index.html
+          cp "Super_Pixel_Soccer.html" www/index.html
       - uses: actions/setup-node@v4
         with:
           node-version: 22
